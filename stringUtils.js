@@ -15,7 +15,7 @@ export function reverse(str) {
 }
 
 export function contains(str, substr) {
-    if (!str || !substr || typeof str !== string || typeof substr !== string) {
+    if (!str || !substr || typeof str !== "string" || typeof substr !== "string"g) {
         return false;
     }
 
